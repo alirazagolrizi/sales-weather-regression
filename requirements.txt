@@ -1,0 +1,7 @@
+pandas
+numpy
+joblib
+matplotlib
+seaborn
+scikit-learn
+# xgboost is optional; code falls back to RandomForestRegressor.
